@@ -1,3 +1,3 @@
-console.log("HALO CUY!");
-console.log("GUE BERHASIL BELAJAR NODE JS!");
-console.log("GIT DAN GITHUB, TUNGGU GUE!");
+console.log("Halo Fayrouz!");
+console.log("Gue sudah berhasil upload ke GitHub!");
+console.log("Sekarang gue belajar update project!");
